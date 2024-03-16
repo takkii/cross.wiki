@@ -1,0 +1,1 @@
+Welcome to the neoruby-debugger [wiki](https://github.com/takkii/neoruby-debugger/wiki/manual)!
