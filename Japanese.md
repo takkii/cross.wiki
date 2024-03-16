@@ -1,0 +1,177 @@
+<div align="right">
+   <p>言語を選択 / <a href="https://github.com/takkii/neoruby-debugger/wiki/manual">英語</a> / 日本語</p>
+</div>
+
+### ネオルビーデバッガー
+
+- [nvim-dap-go](https://github.com/leoluz/nvim-dap-go) / [nvim-dap-ruby](https://github.com/suketa/nvim-dap-ruby)
+
+※ 上記リポジトリを参考に作成しています。
+
+#### 依存ライブラリをインストールします。
+
+> gem install debug
+
+> gem install readapt
+
+#### readapt
+
+- Rails 環境のみ。
+
+- Ruby_VERSION:  3.1.x は Windows 上でビルドできます。
+
+- 3.2.x UNIX環境でもビルドエラーになります。
+
+- [ ] ※ 動作は未確認です。
+
+※ GemfileのRubyバージョン仕様もそれに伴い変更となります。
+
+#### ヘルプを追加
+
+> :h neoruby-debugger@ja
+
+日本語版ヘルプ
+
+> :h neoruby-debugger@ja
+
+英語版ヘルプ
+
+※内容を更新しました。 履歴：2023/12/22
+
+#### 開発環境
+
+```markdown
+# ホームフォルダ
+cd $HOME
+git clone git@github.com:takkii/neoruby-debugger.git
+
+# init.vim
+set runtimepath+=~/neoruby-debugger
+
+# lua/neoruby-debugger.lua
+96 行 -- OS が異なる環境ごとの設定。
+... rbenvやanyenvなど、各環境で使用するRubyのバージョン管理のPATHを変更します。
+
+# Neovim でヘルプタグを貼り直します。
+:helptags ~/neoruby-debugger/doc
+```
+
+#### init.vim に追加
+
+```markdown
+# 外観の前に設定
+lua require('neoruby-debugger').setup()
+lua require('dapui').setup()
+```
+
+#### 使い方
+
+```markdown
+# init.vim
+
+" 例: vim-comのPATH、vim-plugを使用しています。
+if filereadable(expand('~/.neovim/plugged/vim-com/plugins/refac.vim'))
+  source ~/.neovim/plugged/vim-com/plugins/refac.vim
+endif
+
+" vim-plugに追加
+Plug 'mfussenegger/nvim-dap'
+Plug 'rcarriga/nvim-dap-ui'
+Plug 'takkii/neoruby-debugger'
+Plug 'takkii/vim-com'
+
+" 依存ライブラリがインストールされていない場合に実行
+Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
+
+" vim-com, バージョン: 1.0.0
+
+※ vim-com/refac.vimをsourceで適用していることが条件です。
+
+"vim-plugでプラグインをインストール
+:PLI
+
+" vim-plug内プラグインを更新
+:PLU
+
+" 行にカーソルを停止、ブレークポイント
+:BreakPoint
+
+" デバッグUI起動
+:UIOpen
+
+" デバッグ起動後、1を選ぶ
+:Debug
+
+" UI 非表示
+:UIToggle
+
+" デバッグUI解除
+:UIClose
+
+" UIなし、インタラクティブ
+:RPOpen
+```
+
+### 動作確認
+
+```markdown
+# Testing ENV, Windows11 Home.
+・ 1. run current file ⭕
+・ 2. run rake ⭕ ※ タスクをdefaultに設定します。
+・ 3. run current rspec file ⭕
+・ 4. run current rspec file:current line ⭕
+・ 5. run rspec ⭕
+・ 6. run rails, 未検証. ❎
+・ 7. run rails:use readapt, 未検証. ❎
+・ 8. run sinatra ⭕
+・ 9. run docker, 未検証. ❎
+```
+
+> エラーメッセージの検索はerror.rb に移動しました。
+
+※ 更新履歴 : 2023/12/22
+
+#### 変更ログ
+
+・最新のUIに対応しました。
+
+```markdown
+- 左から 3 番目の緑色のボタンを押します。
+
+- Ubuntu22.04では、Neovimを自分でビルドするとボタンがアイコンになります。
+
+- Windows Neovim (配布版) では、緑色または赤色のボタンとして表示されます。
+
+- GitHubのフォークボタンからフォークを辿れるようにしてください。
+```
+
+- lua/neoruby-debugger.lua
+
+> 96 行 : -- OS が異なる環境ごとの設定。
+
+```markdown
+条件分岐によりPATHが自動で切り替わるようになりました。
+```
+
+※ 全ての環境に対応しているわけではないので、
+
+正常に動作していない場合は、PATHを手動で入力してください。
+
+∟「Here for other PATH.」を追加しました。 ソース内にコメントとして記載されています。
+
+手動でPATHを変更する先として参照してください。
+
+#### 動作の様子 (Windows 11)
+
+![neoruby-debugger](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
+
+#### 動作の様子 (Ubuntu 22.04)
+
+![neoruby-debugger_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
+
+#### 動作の様子 (Intel Mac / MacOS Monterey)
+
+![neoruby-debugger_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
+
+
+#### ネオルビーデバッガーの公開日 : 2023/05/27
