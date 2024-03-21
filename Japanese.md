@@ -77,6 +77,7 @@ endif
 " vim-plugに追加
 Plug 'mfussenegger/nvim-dap'
 Plug 'rcarriga/nvim-dap-ui'
+Plug 'nvim-neotest/nvim-nio'
 Plug 'takkii/neoruby-debugger'
 Plug 'takkii/vim-com'
 
