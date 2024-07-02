@@ -16,7 +16,7 @@
 
 #### readapt
 
-- Sinatra / Rails Env
+- It works in a Sinatra/Rails environment.
 
 Confirmed that it works with sinatra.
 
