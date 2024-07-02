@@ -124,6 +124,8 @@ The condition is that vim-com/refac.vim is applied as source.
 ・ 9. run sinatra:use readapt ⭕
 ```
 
+※ The function to use the Docker environment has been removed.
+
 > Search for error messages has been moved to error.rb
 
 ※ Update log : 2023/12/22
