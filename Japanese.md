@@ -18,7 +18,9 @@
 
 - Sinatra / Rails環境で動作します。
 
-※ Sinatraで動作を確認しました。
+Sinatraで動作を確認しました。
+
+※ UNIX環境を推奨します。
 
 #### ヘルプを追加
 
@@ -121,6 +123,8 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 ・ 8. run sinatra ⭕
 ・ 9. run sinatra:use readapt ⭕
 ```
+
+※ Docker環境を利用する機能は削除しました。
 
 > エラーメッセージの検索はerror.rb に移動しました。
 
