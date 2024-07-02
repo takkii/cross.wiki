@@ -168,4 +168,4 @@ Please mark it as the destination to change the PATH.
 
 ![neoruby-debugger_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
 
-#### release date : 2024/07/02
+#### release date : 2023/05/27
