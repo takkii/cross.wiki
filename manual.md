@@ -16,15 +16,9 @@
 
 #### readapt
 
-- Rails environment only.
+- Sinatra / Rails Env
 
-- Ruby_VERSION: 3.1.x can be built on Windows.
-
-- 3.2.x causes a build error even in UNIX environment.
-
-- [ ] ※ Operation is unconfirmed.
-
-※ The Ruby version specification in Gemfile will be changed accordingly.
+Moving, Sinatra env check.
 
 #### Add help
 
@@ -122,10 +116,10 @@ The condition is that vim-com/refac.vim is applied as source.
 ・ 3. run current rspec file ⭕
 ・ 4. run current rspec file:current line ⭕
 ・ 5. run rspec ⭕
-・ 6. run rails, unverified. ❎
-・ 7. run rails:use readapt, unverified. ❎
+・ 6. run rails ⭕
+・ 7. run rails:use readapt, unverified. ⭕
 ・ 8. run sinatra ⭕
-・ 9. run docker, unverified. ❎
+・ 9. run sinatra:use readapt ⭕
 ```
 
 > Search for error messages has been moved to error.rb
