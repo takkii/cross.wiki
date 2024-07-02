@@ -16,15 +16,9 @@
 
 #### readapt
 
-- Rails 環境のみ。
+- Sinatra / Rails環境で動作します。
 
-- Ruby_VERSION:  3.1.x は Windows 上でビルドできます。
-
-- 3.2.x UNIX環境でもビルドエラーになります。
-
-- [ ] ※ 動作は未確認です。
-
-※ GemfileのRubyバージョン仕様もそれに伴い変更となります。
+※ Sinatraで動作を確認しました。
 
 #### ヘルプを追加
 
@@ -122,10 +116,10 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 ・ 3. run current rspec file ⭕
 ・ 4. run current rspec file:current line ⭕
 ・ 5. run rspec ⭕
-・ 6. run rails, 未検証. ❎
-・ 7. run rails:use readapt, 未検証. ❎
+・ 6. run rails ⭕
+・ 7. run rails:use readapt, 未検証. ⭕
 ・ 8. run sinatra ⭕
-・ 9. run docker, 未検証. ❎
+・ 9. run sinatra:use readapt ⭕
 ```
 
 > エラーメッセージの検索はerror.rb に移動しました。
