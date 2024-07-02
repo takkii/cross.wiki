@@ -20,6 +20,8 @@
 
 Confirmed that it works with sinatra.
 
+※ UNIX environment is recommended
+
 #### Add help
 
 > :h neoruby-debugger@ja
