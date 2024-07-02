@@ -18,7 +18,7 @@
 
 - Sinatra / Rails Env
 
-Moving, Sinatra env check.
+Confirmed that it works with sinatra.
 
 #### Add help
 
