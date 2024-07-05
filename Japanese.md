@@ -57,6 +57,22 @@ set runtimepath+=~/neoruby-debugger
 ```markdown
 # 外観の前に設定
 lua require('neoruby-debugger').setup()
+
+# rdbgなど、PATHが独自のもので接続できないときに使う
+require('neoruby-debugger').setup {
+  -- rdbg configurations
+  rdbg = {
+    home = os.getenv("HOME"),
+    path = home .. "/.anyenv/envs/goenv/shims/rdbg",
+    initialize_timeout_sec = 20,
+    port = "${port}",
+    args = {},
+    build_flags = "",
+    detached = true,
+    cwd = nil,
+  },
+}
+
 lua require('dapui').setup()
 ```
 
