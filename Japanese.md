@@ -59,7 +59,7 @@ set runtimepath+=~/neoruby-debugger
 lua require('neoruby-debugger').setup()
 
 # rdbgなど、PATHが独自のもので接続できないときに使う
-require('neoruby-debugger').setup {
+lua require('neoruby-debugger').setup {
   -- rdbg configurations
   rdbg = {
     home = os.getenv("HOME"),
