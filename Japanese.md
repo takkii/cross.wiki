@@ -63,7 +63,7 @@ require('neoruby-debugger').setup {
   -- rdbg configurations
   rdbg = {
     home = os.getenv("HOME"),
-    path = home .. "/.anyenv/envs/goenv/shims/rdbg",
+    path = home .. "/.anyenv/envs/rbenv/shims/rdbg",
     initialize_timeout_sec = 20,
     port = "${port}",
     args = {},
