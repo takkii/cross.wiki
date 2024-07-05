@@ -58,7 +58,7 @@ set runtimepath+=~/neoruby-debugger
 # 外観の前に設定
 lua require('neoruby-debugger').setup()
 
-# rdbgなど、PATHが独自のもので接続できないときに使う
+# rdbgに接続できないとき、pathを設定します
 lua require('neoruby-debugger').setup {
   -- rdbg configurations
   rdbg = {
