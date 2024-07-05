@@ -62,8 +62,8 @@ lua require('neoruby-debugger').setup()
 lua require('neoruby-debugger').setup {
   -- rdbg configurations
   rdbg = {
-    home = os.getenv("HOME"),
-    path = home .. "/.anyenv/envs/rbenv/shims/rdbg",
+    -- Path of homebrew ruby ​​in silicon mac.
+    path = "/opt/homebrew/opt/ruby/bin",
     initialize_timeout_sec = 20,
     port = "${port}",
     args = {},
