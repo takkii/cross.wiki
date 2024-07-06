@@ -60,7 +60,7 @@ lua require('neoruby-debugger').setup()
 
 # Manually edit the settings for rdbg etc.
 lua require('neoruby-debugger').setup {
-  -- rdbg configurations, The path is connected separately.
+  -- Example, rdbg configurations. The path is connected separately.
   rdbg = {
     initialize_timeout_sec = 20,
     port = "${port}",
