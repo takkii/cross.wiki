@@ -58,10 +58,10 @@ set runtimepath+=~/neoruby-debugger
 # 外観の前に設定
 lua require('neoruby-debugger').setup()
 
-# アダプタの設定を追加します
+# rdbgなどの設定を手動で編集します
 
 lua require('neoruby-debugger').setup {
-  -- rdbgの設定、パスは別で接続しています。
+  -- 例えば、rdbgの設定。パスは別で接続しています。
   rdbg = {
     initialize_timeout_sec = 20,
     port = "${port}",
