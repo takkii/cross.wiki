@@ -58,13 +58,10 @@ set runtimepath+=~/neoruby-debugger
 # Set before appearance etc.
 lua require('neoruby-debugger').setup()
 
-# Set path when unable to connect to rdbg / rails / bundle / readapt / rackup / rspec / rake
+# Set path when unable to connect
 lua require('neoruby-debugger').setup {
-  -- rdbg configurations
+  -- rdbg configurations, The path is connected separately.
   rdbg = {
-    -- For example, on a silicon mac, install ruby ​​from homebrew and set up rdbg.
-    -- I don't have an actual device like an M1, so I'll change the PATH accordingly.
-    path = "/opt/homebrew/opt/ruby/bin/rdbg",
     initialize_timeout_sec = 20,
     port = "${port}",
     args = {},
