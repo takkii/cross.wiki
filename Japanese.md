@@ -70,6 +70,15 @@ lua require('neoruby-debugger').setup {
     detached = true,
     cwd = nil,
   },
+  -- 初期値でanyenvを利用。その他のパスをつなぐ例を記載。
+  -- ※ / rails / bundle / readapt / rackup / rspec / rake / が対象
+  rails = {
+    home = os.getenv("HOME"),
+    path = home .. '/.anyenv/envs/rbenv/shims/rails',
+    -- rails = home .. '/.rbenv/shims/rails'
+    -- rails = '/usr/local/bin/rails'
+    -- rails = 'rails.bat'
+    -- ... 
 }
 
 lua require('dapui').setup()
