@@ -69,6 +69,15 @@ lua require('neoruby-debugger').setup {
     detached = true,
     cwd = nil,
   },
+  -- Use anyenv, Other Paths, / rails / bundle / readapt / rackup / rspec / rake / 
+  rails = {
+    home = os.getenv("HOME"),
+    path = home .. '/.anyenv/envs/rbenv/shims/rails',
+    -- rails = home .. '/.rbenv/shims/rails'
+    -- rails = '/usr/local/bin/rails'
+    -- rails = 'rails.bat'
+    -- ... 
+  },
 }
 
 lua require('dapui').setup()
