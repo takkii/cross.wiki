@@ -89,9 +89,9 @@ lua require('dapui').setup()
 ```markdown
 # init.vim
 
-" 例: vim-comのPATH、vim-plugを使用しています。
-if filereadable(expand('~/.neovim/plugged/vim-com/plugins/refac.vim'))
-  source ~/.neovim/plugged/vim-com/plugins/refac.vim
+" vim-plugを使用中。
+if filereadable(expand('~/.neovim/plugged/neoruby-debugger/plugins/command.vim'))
+  source ~/.neovim/plugged/neoruby-debugger/plugins/command.vim
 endif
 
 " vim-plugに追加
@@ -99,14 +99,11 @@ Plug 'mfussenegger/nvim-dap'
 Plug 'rcarriga/nvim-dap-ui'
 Plug 'nvim-neotest/nvim-nio'
 Plug 'takkii/neoruby-debugger'
-Plug 'takkii/vim-com'
 
 " 依存ライブラリがインストールされていない場合に実行
 Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 
-" vim-com, バージョン: 1.0.0
-
-※ vim-com/refac.vimをsourceで適用していることが条件です。
+※ neoruby-debugger/command.vimをsourceで適用していることが条件です。
 
 "vim-plugでプラグインをインストール
 :PLI
