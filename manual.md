@@ -139,7 +139,7 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 ・ 4. run current rspec file:current line ⭕
 ・ 5. run rspec ⭕
 ・ 6. run rails ⭕
-・ 7. run rails:use readapt, unverified. ⭕
+・ 7. run rails:use readapt. ⭕
 ・ 8. run sinatra ⭕
 ・ 9. run sinatra:use readapt ⭕
 ```
