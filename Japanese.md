@@ -139,8 +139,8 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 ・ 3. run current rspec file ⭕
 ・ 4. run current rspec file:current line ⭕
 ・ 5. run rspec ⭕
-・ 6. run rails ⭕
-・ 7. run rails:use readapt, 未検証. ⭕
+・ 6. run rails ⭕ プロセスを自分でKillする必要あり。
+・ 7. run rails:use readapt. ⭕
 ・ 8. run sinatra ⭕
 ・ 9. run sinatra:use readapt ⭕
 ```
