@@ -138,7 +138,7 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 ・ 3. run current rspec file ⭕
 ・ 4. run current rspec file:current line ⭕
 ・ 5. run rspec ⭕
-・ 6. run rails ⭕
+・ 6. run rails ⭕ ※ You need to kill the process yourself.
 ・ 7. run rails:use readapt. ⭕
 ・ 8. run sinatra ⭕
 ・ 9. run sinatra:use readapt ⭕
