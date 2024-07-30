@@ -133,7 +133,7 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 
 ```markdown
 ・ 1. run current file ⭕
-・ 2. run current file:use rdbg ⭕
+・ 2. Exploring rdbg in rubygems ⭕
 ・ 3. run rake ⭕ ※ Set the task to be the default.
 ・ 4. run current rspec file ⭕
 ・ 5. run current rspec file:current line ⭕
