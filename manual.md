@@ -133,17 +133,16 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 
 ```markdown
 ・ 1. run current file ⭕
-・ 2. Exploring rdbg in rubygems ⭕
-・ 3. run rake ⭕ ※ Set the task to be the default.
-・ 4. run current rspec file ⭕
-・ 5. run current rspec file:current line ⭕
-・ 6. run rspec ⭕
-・ 7. run rails:use readapt ⭕
-・ 8. run rails:use rdbg ⭕
-・ 9. run sinatra ⭕
-・ 10. run sinatra:use rdbg ⭕
-・ 11. run sinatra:use readapt ⭕
-・ 12. run sinatra:use readapt and rdbg ⭕
+・ 2. run rake ⭕ ※ Set the task to be the default.
+・ 3. run current rspec file ⭕
+・ 4. run current rspec file:current line ⭕
+・ 5. run rspec ⭕
+・ 6. run rails:use readapt ⭕
+・ 7. run rails:use rdbg ⭕
+・ 8. run sinatra ⭕
+・ 9. run sinatra:use rdbg ⭕
+・ 10. run sinatra:use readapt ⭕
+・ 11. run sinatra:use readapt and rdbg ⭕
 ```
 
 ※ The function to use the Docker environment has been removed.
