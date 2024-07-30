@@ -134,7 +134,7 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 
 ```markdown
 ・ 1. run current file ⭕
-・ 2. run current file:use rdbg ⭕
+・ 2. Exploring rdbg in rubygems ⭕
 ・ 3. run rake ⭕ ※ タスクをdefaultに設定します。
 ・ 4. run current rspec file ⭕
 ・ 5. run current rspec file:current line ⭕
