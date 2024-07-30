@@ -133,13 +133,12 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 ### 動作確認
 
 ```markdown
-# Testing ENV, Windows11 Home.
 ・ 1. run current file ⭕
-・ 2. run rake ⭕ ※ タスクをdefaultに設定します。
-・ 3. run current rspec file ⭕
-・ 4. run current rspec file:current line ⭕
-・ 5. run rspec ⭕
-・ 6. run rails ⭕ ※ プロセスを自分でKillする必要あり。
+・ 2. run current file:use rdbg ⭕
+・ 3. run rake ⭕ ※ タスクをdefaultに設定します。
+・ 4. run current rspec file ⭕
+・ 5. run current rspec file:current line ⭕
+・ 6. run rspec ⭕
 ・ 7. run rails:use readapt. ⭕
 ・ 8. run sinatra ⭕
 ・ 9. run sinatra:use readapt ⭕
