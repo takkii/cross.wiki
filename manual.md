@@ -138,9 +138,12 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 ・ 4. run current rspec file ⭕
 ・ 5. run current rspec file:current line ⭕
 ・ 6. run rspec ⭕
-・ 7. run rails:use readapt. ⭕
-・ 8. run sinatra ⭕
-・ 9. run sinatra:use readapt ⭕
+・ 7. run rails:use readapt ⭕
+・ 8. run rails:use rdbg
+・ 9. run sinatra ⭕
+・ 10. run sinatra:use rdbg
+・ 11. run sinatra:use readapt ⭕
+・ 12. run sinatra:use readapt and rdbg
 ```
 
 ※ The function to use the Docker environment has been removed.
