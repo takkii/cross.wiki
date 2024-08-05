@@ -83,6 +83,15 @@ lua require('neoruby-debugger').setup {
 lua require('dapui').setup()
 ```
 
+#### After installing Rubygems/debug
+
+```markdown
+# Find the path of rdbg on the command line
+echo -n $(which rdbg)
+```
+
+※ Run this if you don't know where rdbg is.
+
 #### How to use
 
 ```markdown
