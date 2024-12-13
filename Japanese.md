@@ -154,6 +154,7 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 ・ 10. run sinatra:use rdbg ⭕
 ・ 11. run sinatra:use readapt ⭕
 ・ 12. run sinatra:use readapt and rdbg ⭕
+・ 13. wsl2 run current file : prototype ❎ ※ 試作版は修正が入ります。
 ```
 
 ※ Docker環境を利用する機能は削除しました。
