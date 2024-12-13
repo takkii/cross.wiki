@@ -153,7 +153,7 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 ・ 10. run sinatra:use rdbg ⭕
 ・ 11. run sinatra:use readapt ⭕
 ・ 12. run sinatra:use readapt and rdbg ⭕
-・ 13. wsl2 run current file : prototype ⭕
+・ 13. wsl2 run current file ⭕
 ※ On the WSL2 side run, RUBY_DEBUG_PORT=38698 RUBY_DEBUG_HOST=0.0.0.0 rdbg
 
 ※ The function to use the Docker environment has been removed.
