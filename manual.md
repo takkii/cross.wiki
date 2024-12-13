@@ -153,6 +153,8 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 ・ 10. run sinatra:use rdbg ⭕
 ・ 11. run sinatra:use readapt ⭕
 ・ 12. run sinatra:use readapt and rdbg ⭕
+・ 13. wsl2 run current file : prototype ❎
+※ The prototype will be revised.
 ```
 
 ※ The function to use the Docker environment has been removed.
