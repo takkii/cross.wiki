@@ -162,7 +162,7 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 
 > エラーメッセージの検索はerror.rb に移動しました。
 
-※ 更新履歴 : 2023/12/22
+※ 更新履歴 : 2024/12/13
 
 #### 変更ログ
 
