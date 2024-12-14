@@ -160,7 +160,7 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 
 > Search for error messages has been moved to error.rb
 
-※ Update log : 2023/12/22
+※ Update log : 2024/12/13
 
 #### Change log
 
