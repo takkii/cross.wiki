@@ -1,1 +1,1 @@
-__My customized ruby ​​debugger for neovim__
+_Success doesn't last long. You can get back up again and again in life._
