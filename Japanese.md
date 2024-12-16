@@ -196,7 +196,9 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 
 #### 動作の様子 (Windows 11)
 
-![neoruby-debugger](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
+![neoruby-debugger_neovim-qt](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
+
+![neoruby-debugger_goneovim](https://github.com/takkii/neoruby-debugger/blob/main/image/goneovim_rubyfile_debug.gif)
 
 #### 動作の様子 (Ubuntu 22.04)
 
