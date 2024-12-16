@@ -197,8 +197,6 @@ Please mark it as the destination to change the PATH.
 
 ![neoruby-debugger_neovim-qt](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
 
-![solagraph_goneovim_windows](https://github.com/takkii/.netfile/blob/main/images/LSP.gif)
-
 #### How it works (Ubuntu 22.04)
 
 ![neoruby-debugger_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
