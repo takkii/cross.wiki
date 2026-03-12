@@ -2,6 +2,8 @@
    <p>Select Language / English / <a href="https://github.com/takkii/neoruby-debugger/wiki/Japanese">Japanese</a></p>
 </div>
 
+> The contents have been updated. History: 2026/03/13
+
 #### Install dependent libraries.
 
 > gem install debug
@@ -25,8 +27,6 @@ Japanese version help
 > :h neoruby-debugger@en
 
 English version help
-
-※ The contents have been updated. History: 2023/12/22
 
 #### Developments env.
 
