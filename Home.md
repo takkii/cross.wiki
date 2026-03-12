@@ -5,4 +5,6 @@ Welcome to the neoruby-debugger [wiki](https://github.com/takkii/neoruby-debugge
 Rubyアソシエーション開発助成金2024、応募作品です。
 ```
 
+現在、[.file](https://github.com/takkii/.file)プロジェクトで動作します。
+
 [Youtube: neoruby-debugger_動作の様子](https://www.youtube.com/watch?v=gS5gMOp6IMw)
