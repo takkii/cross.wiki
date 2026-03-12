@@ -11,4 +11,4 @@ Youtube: [neoruby-debugger](https://www.youtube.com/watch?v=gS5gMOp6IMw)の動�
 
 動画は、[.netfile](https://github.com/takkii/.netfile)を使用しています。
 
-※ windows11/scoop/ruby-4.0.1でLSPが動作しないため、.netfileは利用できません。
+※ windows11/scoop/ruby-4.0.1でLSPなどが十分に動作しないため、.netfileは利用できません。
