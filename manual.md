@@ -2,12 +2,6 @@
    <p>Select Language / English / <a href="https://github.com/takkii/neoruby-debugger/wiki/Japanese">Japanese</a></p>
 </div>
 
-### neoruby-debugger.
-
-- [nvim-dap-go](https://github.com/leoluz/nvim-dap-go) / [nvim-dap-ruby](https://github.com/suketa/nvim-dap-ruby)
-
-※ Created with reference to the above repository.
-
 #### Install dependent libraries.
 
 > gem install debug
