@@ -2,6 +2,8 @@
    <p>言語を選択 / <a href="https://github.com/takkii/neoruby-debugger/wiki/manual">英語</a> / 日本語</p>
 </div>
 
+> 内容を更新しました。 履歴： 2026/03/13
+
 #### 依存ライブラリをインストールします。
 
 > gem install debug
@@ -25,8 +27,6 @@ Sinatraで動作を確認しました。
 > :h neoruby-debugger@ja
 
 英語版ヘルプ
-
-※内容を更新しました。 履歴：2023/12/22
 
 #### 開発環境
 
