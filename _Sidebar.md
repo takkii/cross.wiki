@@ -1,1 +1,1 @@
-_Success doesn't last long. You can get back up again and again in life._
+_Never Give 🆙_
