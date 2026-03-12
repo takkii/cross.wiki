@@ -2,12 +2,6 @@
    <p>言語を選択 / <a href="https://github.com/takkii/neoruby-debugger/wiki/manual">英語</a> / 日本語</p>
 </div>
 
-### ネオルビーデバッガー
-
-- [nvim-dap-go](https://github.com/leoluz/nvim-dap-go) / [nvim-dap-ruby](https://github.com/suketa/nvim-dap-ruby)
-
-※ 上記リポジトリを参考に作成しています。
-
 #### 依存ライブラリをインストールします。
 
 > gem install debug
