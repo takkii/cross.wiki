@@ -1,7 +1,7 @@
 Welcome to the cross [wiki](https://github.com/takkii/cross/wiki/manual)!
 
 ```markdown
-# 採択は見送りでした。
+# 旧:neoruby-debuggerの採択は見送りでした。
 Rubyアソシエーション開発助成金2024、応募作品です。
 ```
 
