@@ -1,5 +1,5 @@
 <div align="right">
-   <p>言語を選択 / <a href="https://github.com/takkii/neoruby-debugger/wiki/manual">英語</a> / 日本語</p>
+   <p>言語を選択 / <a href="https://github.com/takkii/cross/wiki/manual">英語</a> / 日本語</p>
 </div>
 
 > 内容を更新しました。 履歴： 2026/03/13
@@ -20,11 +20,11 @@ Sinatraで動作を確認しました。
 
 #### ヘルプを追加
 
-> :h neoruby-debugger@ja
+> :h cross@ja
 
 日本語版ヘルプ
 
-> :h neoruby-debugger@ja
+> :h cross@ja
 
 英語版ヘルプ
 
@@ -33,28 +33,28 @@ Sinatraで動作を確認しました。
 ```markdown
 # ホームフォルダ
 cd $HOME
-git clone git@github.com:takkii/neoruby-debugger.git
+git clone git@github.com:takkii/cross.git
 
 # init.vim
-set runtimepath+=~/neoruby-debugger
+set runtimepath+=~/cross
 
-# lua/neoruby-debugger.lua
+# lua/cross.lua
 96 行 -- OS が異なる環境ごとの設定。
 ... rbenvやanyenvなど、各環境で使用するRubyのバージョン管理のPATHを変更します。
 
 # Neovim でヘルプタグを貼り直します。
-:helptags ~/neoruby-debugger/doc
+:helptags ~/cross/doc
 ```
 
 #### init.vim に追加
 
 ```markdown
 # 外観の前に設定
-lua require('neoruby-debugger').setup()
+lua require('cross').setup()
 
 # rdbgなどの設定を手動で編集します
 
-lua require('neoruby-debugger').setup {
+lua require('cross').setup {
   -- 例えば、rdbgの設定。パスは別で接続しています。
   rdbg = {
     initialize_timeout_sec = 20,
@@ -93,20 +93,20 @@ echo -n $(which rdbg)
 # init.vim
 
 " vim-plugを使用中。
-if filereadable(expand('~/.neovim/plugged/neoruby-debugger/plugins/command.vim'))
-  source ~/.neovim/plugged/neoruby-debugger/plugins/command.vim
+if filereadable(expand('~/.neovim/plugged/cross/plugins/command.vim'))
+  source ~/.neovim/plugged/cross/plugins/command.vim
 endif
 
 " vim-plugに追加
 Plug 'mfussenegger/nvim-dap'
 Plug 'rcarriga/nvim-dap-ui'
 Plug 'nvim-neotest/nvim-nio'
-Plug 'takkii/neoruby-debugger'
+Plug 'takkii/cross'
 
 " 依存ライブラリがインストールされていない場合に実行
-Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
+Plug 'takkii/cross', { 'do': 'bundle update' }
 
-※ neoruby-debugger/command.vimをsourceで適用していることが条件です。
+※ cross/command.vimをsourceで適用していることが条件です。
 
 "vim-plugでプラグインをインストール
 :PLI
@@ -172,7 +172,7 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 - GitHubのフォークボタンからフォークを辿れるようにしてください。
 ```
 
-- lua/neoruby-debugger.lua
+- lua/cross.lua
 
 > 96 行 : -- OS が異なる環境ごとの設定。
 
@@ -201,4 +201,4 @@ Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
 ![neoruby-debugger_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
 
 
-#### ネオルビーデバッガーの公開日 : 2023/05/27
+#### ネオルビーデバッガー/クロスの公開日 : 2023/05/27
