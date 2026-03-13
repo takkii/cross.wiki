@@ -191,8 +191,6 @@ Please mark it as the destination to change the PATH.
 
 ![neoruby-debugger_neovim-qt](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
 
-![neoruby-debugger_goneovim](https://github.com/takkii/neoruby-debugger/blob/main/image/goneovim_rubyfile_debug.gif)
-
 #### How it works (Ubuntu 22.04)
 
 ![neoruby-debugger_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
