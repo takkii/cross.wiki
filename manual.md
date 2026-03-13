@@ -1,5 +1,5 @@
 <div align="right">
-   <p>Select Language / English / <a href="https://github.com/takkii/neoruby-debugger/wiki/Japanese">Japanese</a></p>
+   <p>Select Language / English / <a href="https://github.com/takkii/cross/wiki/Japanese">Japanese</a></p>
 </div>
 
 > The contents have been updated. History: 2026/03/13
@@ -20,11 +20,11 @@ Confirmed that it works with sinatra.
 
 #### Add help
 
-> :h neoruby-debugger@ja
+> :h cross@ja
 
 Japanese version help
 
-> :h neoruby-debugger@en
+> :h cross@en
 
 English version help
 
@@ -33,27 +33,27 @@ English version help
 ```markdown
 # Home Folder
 cd $HOME
-git clone git@github.com:takkii/neoruby-debugger.git
+git clone git@github.com:takkii/cross.git
 
 # init.vim
-set runtimepath+=~/neoruby-debugger
+set runtimepath+=~/cross
 
-# lua/neoruby-debugger.lua
+# lua/cross.lua
 96 lines  -- Settings for each environment with a different OS.
 ... Change the PATH of the Ruby version control used in each environment, such as rbenv and anyenv.
 
 # Re-pasting the help PATH / in Neovim
-:helptags ~/neoruby-debugger/doc
+:helptags ~/cross/doc
 ```
 
 #### Added to init.vim.
 
 ```markdown
 # Set before appearance etc.
-lua require('neoruby-debugger').setup()
+lua require('cross').setup()
 
 # Manually edit the settings for rdbg etc.
-lua require('neoruby-debugger').setup {
+lua require('cross').setup {
   -- Example, rdbg configurations. The path is connected separately.
   rdbg = {
     initialize_timeout_sec = 20,
@@ -92,20 +92,20 @@ echo -n $(which rdbg)
 # init.vim
 
 " using vim-plug.
-if filereadable(expand('~/.neovim/plugged/neoruby-debugger/plugins/command.vim'))
-  source ~/.neovim/plugged/neoruby-debugger/plugins/command.vim
+if filereadable(expand('~/.neovim/plugged/cross/plugins/command.vim'))
+  source ~/.neovim/plugged/cross/plugins/command.vim
 endif
 
 " Added in vim-plug
 Plug 'mfussenegger/nvim-dap'
 Plug 'rcarriga/nvim-dap-ui'
 Plug 'nvim-neotest/nvim-nio'
-Plug 'takkii/neoruby-debugger'
+Plug 'takkii/cross'
 
 " Execute when dependent libraries are not installed
-Plug 'takkii/neoruby-debugger', { 'do': 'bundle update' }
+Plug 'takkii/cross', { 'do': 'bundle update' }
 
-The condition is that neoruby-debugger/command.vim is applied as source.
+The condition is that cross/command.vim is applied as source.
 
 "Install the plugin with vim-plug
 :PLI
@@ -171,7 +171,7 @@ The condition is that neoruby-debugger/command.vim is applied as source.
 - Please make it possible to follow the fork from GitHub's fork button.
 ```
 
-- lua/neoruby-debugger.lua
+- lua/cross.lua
 
 > 96 lines : -- Settings for each environment with a different OS.
 
@@ -189,14 +189,14 @@ Please mark it as the destination to change the PATH.
 
 #### How it works (Windows 11)
 
-![neoruby-debugger_neovim-qt](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
+![cross_neovim-qt](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
 
 #### How it works (Ubuntu 22.04)
 
-![neoruby-debugger_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
+![cross_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
 
 #### How it works (Intel Mac / MacOS Monterey)
 
-![neoruby-debugger_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
+![cross_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
 
 #### release date : 2023/05/27
