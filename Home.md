@@ -1,4 +1,4 @@
-Welcome to the neoruby-debugger [wiki](https://github.com/takkii/neoruby-debugger/wiki/manual)!
+Welcome to the cross [wiki](https://github.com/takkii/cross/wiki/manual)!
 
 ```markdown
 # 採択は見送りでした。
