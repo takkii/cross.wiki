@@ -150,6 +150,8 @@ Plug 'takkii/cross', { 'do': 'bundle update' }
 ・ 12. run sinatra:use readapt and rdbg ⭕
 ```
 
+_UNIX環境のみ対応、Windows環境は対象外。_
+
 ※ 更新履歴 : 2026/03/30
 
 #### 変更ログ
