@@ -183,10 +183,6 @@ please manually enter the PATH when it is malfunctioning.
 
 Please mark it as the destination to change the PATH.
 
-#### How it works (Windows 11)
-
-![cross_neovim-qt](https://github.com/takkii/photo/blob/main/images/neoruby-debugger.gif)
-
 #### How it works (Ubuntu 22.04)
 
 ![cross_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
