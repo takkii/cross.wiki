@@ -149,6 +149,8 @@ The condition is that cross/command.vim is applied as source.
 ・ 12. run sinatra:use readapt and rdbg ⭕
 ```
 
+_UNIX ENV only, Out Windows env._
+
 ※ Update log : 2026/03/30
 
 #### Change log
