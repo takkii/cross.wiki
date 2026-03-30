@@ -147,15 +147,9 @@ The condition is that cross/command.vim is applied as source.
 ・ 10. run sinatra:use rdbg ⭕
 ・ 11. run sinatra:use readapt ⭕
 ・ 12. run sinatra:use readapt and rdbg ⭕
-# On the WSL2 side run, RUBY_DEBUG_PORT=38698 RUBY_DEBUG_HOST=0.0.0.0 rdbg
-・ 13. wsl2 run current file ⭕
 ```
 
-※ The function to use the Docker environment has been removed.
-
-> Search for error messages has been moved to error.rb
-
-※ Update log : 2024/12/13
+※ Update log : 2026/03/30
 
 #### Change log
 
