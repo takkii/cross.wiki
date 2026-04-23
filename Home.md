@@ -10,5 +10,3 @@ Rubyアソシエーション開発助成金2024、応募作品です。
 Youtube: [neoruby-debugger/cross](https://www.youtube.com/watch?v=gS5gMOp6IMw)の動画です。
 
 動画は、[.netfile](https://github.com/takkii/.netfile)を使用しています。
-
-※ windows11/scoop/ruby-4.0.1、Rubyが動作不良のため.netfileは利用できません。
