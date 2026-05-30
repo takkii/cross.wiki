@@ -183,12 +183,4 @@ please manually enter the PATH when it is malfunctioning.
 
 Please mark it as the destination to change the PATH.
 
-#### How it works (Ubuntu 22.04)
-
-![cross_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
-
-#### How it works (Intel Mac / MacOS Monterey)
-
-![cross_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
-
-#### release date : 2023/05/27
+#### release date : 2026/05/30
