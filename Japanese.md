@@ -2,7 +2,7 @@
    <p>言語を選択 / <a href="https://github.com/takkii/cross/wiki/manual">英語</a> / 日本語</p>
 </div>
 
-> 内容を更新しました。 履歴： 2026/03/13
+> 内容を更新しました。 履歴： 2026/05/30
 
 #### 依存ライブラリをインストールします。
 
@@ -184,12 +184,4 @@ _UNIX環境のみ対応、Windows環境は対象外。_
 
 手動でPATHを変更する先として参照してください。
 
-#### 動作の様子 (Ubuntu 22.04)
-
-![neoruby-debugger_linux](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_linux.gif)
-
-#### 動作の様子 (Intel Mac / MacOS Monterey)
-
-![neoruby-debugger_mac](https://github.com/takkii/photo/blob/main/images/neoruby-debugger_mac.gif)
-
-#### ネオルビーデバッガー/クロスの公開日 : 2023/05/27
+#### ネオルビーデバッガーのコア、リリース時期 : 2023/05/27
