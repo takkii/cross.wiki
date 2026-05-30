@@ -2,7 +2,7 @@
    <p>Select Language / English / <a href="https://github.com/takkii/cross/wiki/Japanese">Japanese</a></p>
 </div>
 
-> The contents have been updated. History: 2026/03/13
+> The contents have been updated. History: 2026/05/30
 
 #### Install dependent libraries.
 
@@ -183,4 +183,4 @@ please manually enter the PATH when it is malfunctioning.
 
 Please mark it as the destination to change the PATH.
 
-#### release date : 2026/05/30
+#### neoruby-debugger core release times: 2023/05/27
