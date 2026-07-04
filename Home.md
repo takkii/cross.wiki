@@ -16,8 +16,10 @@ _※ 事前に、ブレークポイントを指摘箇所に設定とレイアウ
 ```markdown
 # 動作環境
 Windows11 pro
-zonvie
-scoop/neovim
+zonvie v0.3.26
+scoop/neovim v0.12.3
 ```
+
+[akiyosi/zonvie](https://github.com/akiyosi/zonvie) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases)
 
 _※ [.file](https://github.com/takkii/.file)プロジェクトをよしなに設定してあります。_
