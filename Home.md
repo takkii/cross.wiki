@@ -15,7 +15,7 @@ _※ 事前に、ブレークポイントを指定の箇所に設定とレイア
 
 ```markdown
 # 動作環境
-Windows11 pro
+Windows11 pro 25H2
 zonvie v0.3.26
 scoop/neovim v0.12.3
 ```
