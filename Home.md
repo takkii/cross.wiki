@@ -11,7 +11,7 @@ _※ Youtube動画では、[.netfile](https://github.com/takkii/.netfile)を使�
 
 https://github.com/user-attachments/assets/e4bdead0-f6ca-4a6d-8487-ff461a49e3b7
 
-_※ 事前に、ブレークポイントを指摘箇所に設定とレイアウトの調整があります。_
+_※ 事前に、ブレークポイントを指定の箇所に設定とレイアウトの調整があります。_
 
 ```markdown
 # 動作環境
