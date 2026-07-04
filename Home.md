@@ -5,7 +5,7 @@ Welcome to the cross [wiki](https://github.com/takkii/cross/wiki/manual)!
 Rubyアソシエーション開発助成金2024、応募作品です。
 ```
 
-Youtube: [neoruby-debugger](https://www.youtube.com/watch?v=gS5gMOp6IMw)の動画です。
+Youtube: [neoruby-debugger](https://www.youtube.com/watch?v=gS5gMOp6IMw)のDTCL動画です。
 
 _※ Youtube動画では、[.netfile](https://github.com/takkii/.netfile)プロジェクトを使用しています。_
 
