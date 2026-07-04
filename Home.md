@@ -7,7 +7,7 @@ Rubyアソシエーション開発助成金2024、応募作品です。
 
 Youtube: [neoruby-debugger](https://www.youtube.com/watch?v=gS5gMOp6IMw)の動画です。
 
-_※ Youtube動画では、[.netfile](https://github.com/takkii/.netfile)を使用しています。_
+_※ Youtube動画では、[.netfile](https://github.com/takkii/.netfile)プロジェクトを使用しています。_
 
 https://github.com/user-attachments/assets/e4bdead0-f6ca-4a6d-8487-ff461a49e3b7
 
