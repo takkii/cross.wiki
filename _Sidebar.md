@@ -1,1 +1,1 @@
-_Thy will be done📕_
+_Don't repeat history⚔️🪓_
