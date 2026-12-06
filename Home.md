@@ -21,6 +21,6 @@ neovim v0.12.3
 rubyinstaller2/ruby 3.4.6 
 ```
 
-[neovim/releases](https://github.com/neovim/neovim/releases) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases)
+[neovim/releases](https://github.com/neovim/neovim/releases) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases) | [rubyinstaller/archives](https://rubyinstaller.org/downloads/archives/)
 
 _※ [.file](https://github.com/takkii/.file)プロジェクトをよしなに設定してあります。_
