@@ -14,11 +14,11 @@ https://github.com/user-attachments/assets/e4bdead0-f6ca-4a6d-8487-ff461a49e3b7
 _※ 事前に、ブレークポイントを指定の箇所に設定とレイアウトの調整があります。_
 
 ```markdown
-# 動作環境
-Windows11 pro
-zonvie v0.3.26
-neovim v0.12.3
-rubyinstaller2/ruby 3.4.6 
+# 検証の想定環境
+Windows11 pro 25H2 ~ 26H2
+zonvie v0.3.26 ~ v0.4.6
+neovim v0.12.3 ~ v0.12.7
+rubyinstaller2/ruby 3.4.6 ~ 4.0.10 
 ```
 
 [neovim/releases](https://github.com/neovim/neovim/releases) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases) | [rubyinstaller/archives](https://rubyinstaller.org/downloads/archives/)
