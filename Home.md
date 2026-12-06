@@ -18,6 +18,7 @@ _※ 事前に、ブレークポイントを指定の箇所に設定とレイア
 Windows11 pro 25H2
 zonvie v0.3.26
 scoop/neovim v0.12.3
+rubyinstaller2/ruby 3.4.6 
 ```
 
 [akiyosi/zonvie](https://github.com/akiyosi/zonvie) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases)
