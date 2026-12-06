@@ -15,12 +15,12 @@ _※ 事前に、ブレークポイントを指定の箇所に設定とレイア
 
 ```markdown
 # 動作環境
-Windows11 pro 25H2
+Windows11 pro
 zonvie v0.3.26
-scoop/neovim v0.12.3
+neovim v0.12.3
 rubyinstaller2/ruby 3.4.6 
 ```
 
-[akiyosi/zonvie](https://github.com/akiyosi/zonvie) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases)
+[neovim/releases](https://github.com/neovim/neovim/releases) | [zonvie/releases](https://github.com/akiyosi/zonvie/releases)
 
 _※ [.file](https://github.com/takkii/.file)プロジェクトをよしなに設定してあります。_
