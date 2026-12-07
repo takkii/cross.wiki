@@ -1,1 +1,1 @@
-_Don't repeat history⚔️🪓_
+_Don't repeat any humans worst history📔_
